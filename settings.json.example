@@ -1,0 +1,96 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+
+    // 默认打开的配置文件（这里是 CMD）
+    "defaultProfile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+
+    // 关闭前确认，防止误关
+    "confirmCloseAllTabs": true,
+
+    // 复制粘贴设置
+    "copyOnSelect": false,
+    "copyFormatting": "none",
+
+    // ========== 快捷键 ==========
+    "actions":
+    [
+        { "command": {"action": "copy", "singleLine": false }, "keys": "ctrl+c" },
+        { "command": "paste", "keys": "ctrl+v" },
+        { "command": {"action": "copy", "singleLine": false }, "keys": "ctrl+shift+c" },
+        { "command": "paste", "keys": "ctrl+shift+v" },
+        { "command": "find", "keys": "ctrl+shift+f" },
+        { "command": "newTab", "keys": "ctrl+shift+t" },
+        { "command": "newWindow", "keys": "ctrl+shift+n" },
+        { "command": "closePane", "keys": "ctrl+w" },
+        { "command": { "action": "splitPane", "split": "auto", "splitMode": "duplicate" }, "keys": "alt+shift+d" }
+    ],
+
+    // ========== 配置文件列表 ==========
+    "profiles":
+    {
+        "defaults":
+        {
+            // 字体：优先 Cascadia Code，若没有则用 Consolas（不要用 Cascadia Code PL）
+            "font": { "face": "Cascadia Code" },
+            "fontSize": 12,
+            "cursorShape": "bar",
+            "startingDirectory": "<你的代码目录>"
+        },
+        "list":
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "CMD",
+                "icon": "ms-appx:///ProfileIcons/{0caa0dad-35be-5f56-a8ff-afceeeaa6101}.png",
+                "tabTitle": "CMD"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell",
+                "tabTitle": "PowerShell"
+            },
+            {
+                "guid": "{2eceb31a-40d7-4f0e-9da1-7a7e7b27a1c3}",
+                "name": "Git Bash",
+                "commandline": "C:\\Program Files\\Git\\bin\\bash.exe --login -i",
+                "icon": "C:\\Program Files\\Git\\mingw64\\share\\git\\git-for-windows.ico",
+                "startingDirectory": "<你的代码目录>",
+                "tabTitle": "Git Bash",
+                "hidden": false
+            }
+        ]
+    },
+
+    // ========== 配色方案 ==========
+    "schemes":
+    [
+        {
+            "name": "One Half Dark",
+            "black": "#282c34",
+            "red": "#e06c75",
+            "green": "#98c379",
+            "yellow": "#e5c07b",
+            "blue": "#61afef",
+            "purple": "#c678dd",
+            "cyan": "#56b6c2",
+            "white": "#dcdfe4",
+            "brightBlack": "#5c6370",
+            "brightRed": "#e06c75",
+            "brightGreen": "#98c379",
+            "brightYellow": "#e5c07b",
+            "brightBlue": "#61afef",
+            "brightPurple": "#c678dd",
+            "brightCyan": "#56b6c2",
+            "brightWhite": "#dcdfdf",
+            "background": "#282c34",
+            "foreground": "#dcdfe4"
+        }
+    ],
+
+    "themes": []
+}
